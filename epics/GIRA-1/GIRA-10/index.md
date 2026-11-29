@@ -23,3 +23,10 @@ Catalogue de succès (générateurs possédés, cycles cumulés, clics, généra
 - Conservés au prestige ; bonus intégré au multiplicateur global.
 
 Réf. : GDD §9. Domaine ACH.
+## Conception retenue (2026-11-29)
+
+- Spec : `_docs/specs/feat-GIRA-10-ticket.md` — branche `feat/GIRA-10-succes`.
+- Moteur pur `src/engine/achievements.ts` : catalogue de 39 succès (générateurs 1/25/100, cycles gagnés au total 1e3→1e15, clics 100/1 000/10 000, générations 1/5/25, 4 cachés), `unlockAchievements` appelé par `tick` (ne teste que les succès non obtenus, métriques calculées une fois, même référence si rien de neuf), `achievementMultiplier` = 1 + 0,01 × succès dans `globalMultiplier`.
+- Champ `achievements` (conservé au prestige), sauvegarde v4 + migration v3 → v4.
+- UI : onglet Succès (grille, progression, cachés « ??? »), toast à l'obtention détecté par comparaison de référence après chaque avancée de la boucle.
+- Écarté : seuil 500 exemplaires (catalogue déséquilibré), évaluation après chaque action (le tick suffit, ≤ 100 ms).
