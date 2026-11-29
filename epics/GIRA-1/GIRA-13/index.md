@@ -2,13 +2,13 @@
 id: GIRA-13
 type: story
 title: 'PWA : manifest, service worker, installation'
-status: in-progress
+status: done
 parent: GIRA-1
 assignee: matthieu.helary
 priority: medium
 points: 2.0
 created: '2026-11-29T19:23:08+00:00'
-updated: '2026-11-29T22:43:53+00:00'
+updated: '2026-11-29T22:55:18+00:00'
 labels:
 - web
 - mvp
