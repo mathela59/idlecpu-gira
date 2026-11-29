@@ -2,13 +2,13 @@
 id: GIRA-15
 type: story
 title: Simulateur d'équilibrage
-status: in-progress
+status: done
 parent: GIRA-1
 assignee: matthieu.helary
 priority: low
 points: 3.0
 created: '2026-11-29T19:23:08+00:00'
-updated: '2026-11-29T22:55:41+00:00'
+updated: '2026-11-29T23:19:27+00:00'
 labels:
 - tooling
 - eco
