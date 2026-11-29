@@ -33,3 +33,30 @@ Manifest, icônes, service worker (jeu jouable hors connexion), installable depu
 - Non enregistré hors production / hors HTTP(S) / dans Capacitor natif.
 - Lighthouse n'a plus de catégorie PWA (v12+) : vérification par `make pwa-audit`
   (CDP : erreurs d'installabilité, manifeste, service worker, rechargement hors connexion, mise à jour).
+
+## Résumé de livraison
+
+**GIRA-13 — PWA : manifeste, service worker, installation** (`feat/GIRA-13-pwa` → `main`)
+
+Réalisé :
+- Manifeste `public/manifest.webmanifest` (idlecpu, standalone, portrait, couleurs = tokens
+  `--color-bg` / `--color-bg-raised`, adresses relatives), icônes générées par
+  `scripts/pwa/icons.ts` (`make icons`) : SVG + PNG 180/192/512 + maskable 512.
+- Service worker maison émis au build (plugin Vite local, précache de toute la version,
+  version = empreinte du build), cache « app shell » ; aucune dépendance ajoutée.
+- Mise à jour : bandeau « Nouvelle version disponible » (Mettre à jour = sauvegarde puis
+  rechargement ; Plus tard = au prochain lancement) ; seuls les anciens caches sont supprimés.
+- Pas d'enregistrement hors production / hors HTTP(S) / dans Capacitor natif.
+- `make pwa-audit` (Chrome headless, CDP) : manifeste sans erreur, aucune erreur
+  d'installabilité, service worker contrôlant la page, rechargement serveur arrêté +
+  réseau coupé, mise à jour avec partie conservée — PASS.
+- Écart : Lighthouse n'a plus de catégorie PWA (v12+) → contrôles CDP équivalents.
+
+| Règle | Statut | Lien |
+|-------|--------|------|
+| `[BR-PWA-INSTALLABLE]` | créée | — |
+| `[BR-PWA-OFFLINE-PLAY]` | créée | — |
+| `[BR-PWA-UPDATE-PROMPT]` | créée | — |
+| `[BR-PWA-NATIVE-SKIP]` | créée | — |
+| `[PIT-PWA-CACHE-VARY]` | piège créé | lié à `[BR-PWA-OFFLINE-PLAY]` |
+| `[BR-SAVE-*]`, `[BR-LANG-CATALOG-COMPLETE]`, `[BR-UI-*]` | respectées | — |
