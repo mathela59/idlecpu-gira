@@ -2,12 +2,13 @@
 id: GIRA-10
 type: story
 title: Succès et bonus permanents
-status: todo
+status: in-progress
 parent: GIRA-1
+assignee: matthieu.helary
 priority: medium
 points: 3.0
 created: '2026-11-29T19:23:07+00:00'
-updated: '2026-11-29T19:23:07+00:00'
+updated: '2026-11-29T22:01:07+00:00'
 labels:
 - ach
 - mvp
