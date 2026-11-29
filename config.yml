@@ -1,0 +1,33 @@
+prefix: GIRA
+statuses:
+- todo
+- in-progress
+- review
+- done
+- blocked
+done_statuses:
+- done
+default_status: todo
+jira:
+  cloud_id: null
+  project: null
+  epic_link_field: null
+  story_points_field: null
+  issuetype_map:
+    Epic: epic
+    Story: story
+    Task: story
+    Bug: story
+    Sub-task: task
+    Subtask: task
+  type_to_issuetype:
+    epic: Epic
+    story: Story
+    task: Sub-task
+  status_map:
+    To Do: todo
+    In Progress: in-progress
+    In Review: review
+    Done: done
+    Blocked: blocked
+  user_map: {}
