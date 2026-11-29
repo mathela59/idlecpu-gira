@@ -2,12 +2,13 @@
 id: GIRA-9
 type: story
 title: Prestige « Nouvelle génération » et brevets
-status: todo
+status: in-progress
 parent: GIRA-1
+assignee: matthieu.helary
 priority: medium
 points: 3.0
 created: '2026-11-29T19:23:07+00:00'
-updated: '2026-11-29T19:23:07+00:00'
+updated: '2026-11-29T21:53:22+00:00'
 labels:
 - pres
 - mvp
