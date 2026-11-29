@@ -2,12 +2,13 @@
 id: GIRA-6
 type: story
 title: 'Améliorations : Overclocking, Cache L1/L2/L3, Pipeline'
-status: todo
+status: in-progress
 parent: GIRA-1
+assignee: matthieu.helary
 priority: medium
 points: 3.0
 created: '2026-11-29T19:23:07+00:00'
-updated: '2026-11-29T19:23:07+00:00'
+updated: '2026-11-29T21:32:49+00:00'
 labels:
 - eco
 - mvp
@@ -22,3 +23,13 @@ Achats uniques : Overclocking ×3 par générateur (3 rangs), Cache L1/L2/L3 (bo
 - Améliorations remises à zéro au prestige.
 
 Réf. : GDD §5.3. Domaine ECO.
+## Conception retenue (2026-11-29)
+
+Spec : `_docs/specs/feat-GIRA-6-ticket.md` — branche `feat/GIRA-6-ameliorations`.
+
+- 3 familles × 3 rangs : Overclocking (par générateur, ×3/rang, coût coûtBase × 100 / 10 000 / 1 000 000, dès 1 possédé), Cache L1/L2/L3 (clic + 1 %/2 %/3 % cumulés de la production ; 500 / 5e4 / 5e6 cycles ; 50 / 250 / 1 000 clics), Pipeline I/II/III (×2/rang global ; 1e7 / 1e10 / 1e13 ; 1e6 / 1e9 / 1e12 cycles gagnés). Valeurs Cache/Pipeline provisoires (GIRA-15).
+- Un rang exige le précédent ; statut possédée / disponible / verrouillée dérivé, jamais stocké.
+- `GameState.upgrades = { id: true }` : reset au prestige (GIRA-9) = `{}`.
+- Branchement sur `generatorMultiplier` (3^overclock × 2^pipeline) et `clickBonus` (production × taux de cache).
+- UI : onglet Améliorations, prochain rang de chaque famille, conditions des verrouillées.
+- Règles : `[BR-ECO-UPGRADE-TABLE]`, `-UPGRADE-UNLOCK`, `-UPGRADE-PURCHASE`, `-OVERCLOCK-TRIPLE`, `-PIPELINE-DOUBLE` (étendent `[BR-ECO-PRODUCTION-FORMULA]`), `-CACHE-CLICK-BONUS` (étend `[BR-ECO-CLICK-GAIN]`).
