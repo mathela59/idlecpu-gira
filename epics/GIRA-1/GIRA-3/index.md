@@ -2,13 +2,13 @@
 id: GIRA-3
 type: story
 title: 'Moteur : boucle de tick à pas fixe 100 ms et grands nombres'
-status: in-progress
+status: done
 parent: GIRA-1
 assignee: matthieu.helary
 priority: highest
 points: 5.0
 created: '2026-11-29T19:23:06+00:00'
-updated: '2026-11-29T20:02:00+00:00'
+updated: '2026-11-29T20:09:16+00:00'
 labels:
 - engine
 - mvp
