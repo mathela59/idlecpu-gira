@@ -2,13 +2,13 @@
 id: GIRA-2
 type: story
 title: 'Socle technique : Svelte + Vite + TS, Vitest, Makefile'
-status: in-progress
+status: done
 parent: GIRA-1
 assignee: matthieu.helary
 priority: highest
 points: 3.0
 created: '2026-11-29T19:23:06+00:00'
-updated: '2026-11-29T19:58:12+00:00'
+updated: '2026-11-29T20:00:57+00:00'
 labels:
 - socle
 - enabler
