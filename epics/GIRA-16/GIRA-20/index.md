@@ -36,5 +36,5 @@ Spec : `_docs/specs/feat-GIRA-20-ticket.md` · Branche : `feat/GIRA-20-click-act
 - **Sauvegarde v9** : migration v8 → v9 (`actions` à zéro) ; réservation v7 → v8 jusqu'à la fusion de GIRA-19.
 - **UI** : `ActionBar` / `ActionButton` dans la zone d'action (au-dessus de « Traiter » sur mobile), état en toutes lettres, barre de progression, `aria-disabled` (bouton toujours focalisable), région polie pour les transitions.
 - **Écarté** : état stocké (redondant) ; facteur d'overclock par exemplaire (affichage qui clignote) ; partage local / loué au prorata (pénaliserait le joueur) ; ne plus compter les clics sur file vide.
-- **Intégration GIRA-19** : `gpuMaxDraw` dans `infraCapacities`, part louée ajoutée après le débit local (hors mémoire / énergie / chaleur), `[BR-SAVE-FORMAT-ACTIONS]` remplace `[BR-SAVE-FORMAT-THERMAL]`.
+- **Intégration GIRA-19** : `gpuMaxDraw` dans `infraCapacities`, part louée ajoutée après le débit local (hors mémoire / énergie / chaleur), `[BR-SAVE-FORMAT-ACTIONS]` remplace la règle du format v8 de GIRA-19.
 
