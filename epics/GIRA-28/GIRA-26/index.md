@@ -2,11 +2,11 @@
 id: GIRA-26
 type: story
 title: Améliorations de la demande clients
-status: in-progress
+status: done
 parent: GIRA-28
 assignee: matthieu.helary
 created: '2026-11-30T11:14:22+00:00'
-updated: '2026-11-30T11:44:39+00:00'
+updated: '2026-11-30T12:08:27+00:00'
 labels:
 - eco
 - load
