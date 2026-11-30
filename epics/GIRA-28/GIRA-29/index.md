@@ -2,11 +2,11 @@
 id: GIRA-29
 type: story
 title: Pics de charge plus fréquents (×3) et intensité qui fluctue pendant le pic
-status: in-progress
+status: done
 parent: GIRA-28
 assignee: matthieu.helary
 created: '2026-11-30T12:36:46+00:00'
-updated: '2026-11-30T12:37:29+00:00'
+updated: '2026-11-30T13:14:11+00:00'
 labels:
 - load
 - eco
