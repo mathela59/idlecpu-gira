@@ -2,12 +2,13 @@
 id: GIRA-18
 type: story
 title: 'Charge : demande aléatoire, pics de charge et file d''attente'
-status: todo
+status: in-progress
 parent: GIRA-16
+assignee: matthieu.helary
 priority: high
 points: 5.0
 created: '2026-11-29T23:36:49+00:00'
-updated: '2026-11-29T23:36:49+00:00'
+updated: '2026-11-30T00:43:59+00:00'
 labels:
 - load
 - engine
