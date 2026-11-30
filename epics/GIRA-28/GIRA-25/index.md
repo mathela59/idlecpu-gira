@@ -2,11 +2,11 @@
 id: GIRA-25
 type: story
 title: Schéma de flux — particules animées pilotées par la demande
-status: in-progress
+status: done
 parent: GIRA-28
 assignee: matthieu.helary
 created: '2026-11-30T11:12:32+00:00'
-updated: '2026-11-30T11:17:56+00:00'
+updated: '2026-11-30T11:44:11+00:00'
 labels:
 - ui
 - animation
