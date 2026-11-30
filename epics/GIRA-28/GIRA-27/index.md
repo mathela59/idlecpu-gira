@@ -2,11 +2,11 @@
 id: GIRA-27
 type: story
 title: 'Réputation : prix du token selon les pics subis et absorbés'
-status: in-progress
+status: done
 parent: GIRA-28
 assignee: matthieu.helary
 created: '2026-11-30T11:14:22+00:00'
-updated: '2026-11-30T12:08:56+00:00'
+updated: '2026-11-30T12:31:17+00:00'
 labels:
 - eco
 - load
