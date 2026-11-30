@@ -2,9 +2,9 @@
 id: GIRA-28
 type: epic
 title: 'Enrichissements post-refonte : visualisation, demande et réputation'
-status: done
+status: in-progress
 created: '2026-11-30T11:15:04+00:00'
-updated: '2026-11-30T12:31:17+00:00'
+updated: '2026-11-30T12:36:47+00:00'
 ---
 
 # Enrichissements post-refonte : visualisation, demande et réputation
