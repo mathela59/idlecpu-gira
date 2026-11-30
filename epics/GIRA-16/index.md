@@ -2,10 +2,10 @@
 id: GIRA-16
 type: epic
 title: 'Refonte : infrastructure d''inférence LLM'
-status: todo
+status: done
 priority: highest
 created: '2026-11-29T23:36:49+00:00'
-updated: '2026-11-29T23:36:49+00:00'
+updated: '2026-11-30T10:16:03+00:00'
 labels:
 - refonte-llm
 ---
