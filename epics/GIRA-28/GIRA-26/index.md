@@ -34,3 +34,15 @@ organique du kit de départ.
 - `make` (lint, tests, simulateur d'équilibrage) vert ; FR / EN.
 
 Réf. : [BR-ECO-UPGRADE-FAMILIES], [BR-ECO-CLIENT-TABLE], GDD §6. Domaines ECO, LOAD, UI.
+## Conception retenue (2026-11-30)
+
+- Deux familles de 3 rangs (45 améliorations) : **Partenariats API** (demande de base ×1,5
+  par rang) et **Référencement** (trafic organique ×4 par rang) — valeurs provisoires,
+  recalage libre au simulateur.
+- Déblocage sur l'apport brut de la ligne Clients ; la capacité de la file suit la demande
+  de base augmentée.
+- Règles : `[BR-ECO-CLIENT-UPGRADES]`, `[BR-ECO-API-PARTNERS]`, `[BR-ECO-ORGANIC-SEO]`,
+  `[BR-LOAD-QUEUE-BOOSTED]`, `[BR-SAVE-CLIENT-UPGRADE-IDS]` (toutes « étend »).
+- Écartés : requêtes plus riches, patience des clients, pics modifiés.
+
+Spec : `_docs/specs/feat-GIRA-26-ticket.md` — branche `feat/GIRA-26-client-upgrades` (locale).
