@@ -2,11 +2,11 @@
 id: GIRA-31
 type: story
 title: 'Recherche : dépenser ses brevets dans un arbre de nœuds'
-status: in-progress
+status: done
 parent: GIRA-30
 assignee: matthieu.helary
 created: '2026-11-30T13:19:51+00:00'
-updated: '2026-11-30T13:20:22+00:00'
+updated: '2026-11-30T14:14:21+00:00'
 labels:
 - pres
 - eco

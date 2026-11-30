@@ -2,10 +2,10 @@
 id: GIRA-30
 type: epic
 title: Renouveler l'intérêt après la première heure
-status: todo
+status: in-progress
 assignee: matthieu.helary
 created: '2026-11-30T13:19:47+00:00'
-updated: '2026-11-30T13:19:47+00:00'
+updated: '2026-11-30T14:14:21+00:00'
 ---
 
 # Renouveler l'intérêt après la première heure
