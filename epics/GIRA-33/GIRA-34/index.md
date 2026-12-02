@@ -2,12 +2,12 @@
 id: GIRA-34
 type: story
 title: Rééquilibrer les contrats et retirer la recommandation d'achat
-status: in-progress
+status: done
 parent: GIRA-33
 assignee: matthieu.helary
 priority: high
 created: '2026-12-01T14:09:11+00:00'
-updated: '2026-12-01T14:11:17+00:00'
+updated: '2026-12-02T08:07:24+00:00'
 labels:
 - eco
 - load
