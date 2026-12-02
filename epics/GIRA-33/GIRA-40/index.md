@@ -2,12 +2,12 @@
 id: GIRA-40
 type: story
 title: Offre de contrat présentée dans une modale à son arrivée
-status: in-progress
+status: done
 parent: GIRA-33
 assignee: matthieu.helary
 priority: high
 created: '2026-12-02T10:26:09+00:00'
-updated: '2026-12-02T10:30:53+00:00'
+updated: '2026-12-02T10:41:06+00:00'
 labels:
 - load
 - ui
