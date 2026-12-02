@@ -2,12 +2,12 @@
 id: GIRA-35
 type: story
 title: 'Pics annoncés et gérés : préavis, priorité des clients, limitation de débit'
-status: todo
+status: in-progress
 parent: GIRA-33
 assignee: matthieu.helary
 priority: high
 created: '2026-12-01T14:09:11+00:00'
-updated: '2026-12-01T14:09:11+00:00'
+updated: '2026-12-02T08:12:10+00:00'
 labels:
 - load
 ---
