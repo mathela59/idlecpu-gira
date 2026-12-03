@@ -2,12 +2,12 @@
 id: GIRA-37
 type: story
 title: 'Types de requêtes : chat, long contexte, batch — un mix qui déplace le goulot'
-status: in-progress
+status: done
 parent: GIRA-33
 assignee: matthieu.helary
 priority: medium
 created: '2026-12-01T14:09:12+00:00'
-updated: '2026-12-03T23:51:50+00:00'
+updated: '2026-12-03T23:54:49+00:00'
 labels:
 - load
 - eco
