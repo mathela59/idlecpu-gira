@@ -2,12 +2,12 @@
 id: GIRA-39
 type: story
 title: 'Vrais enjeux : pénalités de contrat, incidents d''overclock, prix de l''énergie'
-status: todo
+status: in-progress
 parent: GIRA-33
 assignee: matthieu.helary
 priority: low
 created: '2026-12-01T14:09:12+00:00'
-updated: '2026-12-01T14:09:12+00:00'
+updated: '2026-12-03T21:40:29+00:00'
 labels:
 - load
 - eco
