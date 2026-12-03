@@ -2,12 +2,12 @@
 id: GIRA-36
 type: story
 title: 'Défis de génération : nouveau modèle sous contrainte, brevets bonus'
-status: in-progress
+status: done
 parent: GIRA-33
 assignee: matthieu.helary
 priority: high
 created: '2026-12-01T14:09:12+00:00'
-updated: '2026-12-03T07:46:40+00:00'
+updated: '2026-12-03T09:17:52+00:00'
 labels:
 - pres
 ---
