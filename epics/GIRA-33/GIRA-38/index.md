@@ -2,12 +2,12 @@
 id: GIRA-38
 type: story
 title: 'Architecture du modèle choisie au prestige : petit et rapide ou gros et rentable'
-status: todo
+status: in-progress
 parent: GIRA-33
 assignee: matthieu.helary
 priority: medium
 created: '2026-12-01T14:09:12+00:00'
-updated: '2026-12-03T23:12:25+00:00'
+updated: '2026-12-03T23:54:51+00:00'
 labels:
 - pres
 - eco
