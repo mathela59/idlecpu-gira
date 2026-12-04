@@ -3,12 +3,12 @@ id: GIRA-54
 type: story
 title: 'Design v2 — mise en page : desktop scène pleine largeur, mobile barre d''action
   fixe + navigation basse à 4 entrées + feuille Goulot'
-status: in-progress
+status: done
 parent: GIRA-47
 assignee: matthieu.helary
 points: 5.0
 created: '2026-12-04T16:14:51+00:00'
-updated: '2026-12-04T20:01:24+00:00'
+updated: '2026-12-04T21:16:29+00:00'
 labels:
 - ui
 ---
