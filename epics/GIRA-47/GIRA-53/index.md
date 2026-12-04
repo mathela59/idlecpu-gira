@@ -3,12 +3,12 @@ id: GIRA-53
 type: story
 title: 'Design v2 — scène FlowPipeline mobile verticale (390 × 476) : 4 baies, gerbe
   de paquets au clic TRAITER'
-status: in-progress
+status: done
 parent: GIRA-47
 assignee: matthieu.helary
 points: 5.0
 created: '2026-12-04T16:14:51+00:00'
-updated: '2026-12-04T19:30:17+00:00'
+updated: '2026-12-04T20:01:20+00:00'
 labels:
 - ui
 ---
