@@ -3,12 +3,12 @@ id: GIRA-51
 type: story
 title: Design v2 — réhabiller les composants simples (ResourceCounter, ProcessButton,
   AbilityButton, SegmentedControl, UpgradeRow, EventBanner, BottleneckMeter)
-status: in-progress
+status: done
 parent: GIRA-47
 assignee: matthieu.helary
 points: 5.0
 created: '2026-12-04T16:14:51+00:00'
-updated: '2026-12-04T19:17:00+00:00'
+updated: '2026-12-04T20:25:03+00:00'
 labels:
 - ui
 ---
