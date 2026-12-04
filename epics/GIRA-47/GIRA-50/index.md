@@ -3,12 +3,12 @@ id: GIRA-50
 type: story
 title: 'Design v2 — formatage des nombres : espace insécable avant l''unité, chiffres
   tabulaires partout, compteur qui roule à chaque image'
-status: in-progress
+status: done
 parent: GIRA-47
 assignee: matthieu.helary
 points: 2.0
 created: '2026-12-04T16:14:51+00:00'
-updated: '2026-12-04T17:48:47+00:00'
+updated: '2026-12-04T18:41:43+00:00'
 labels:
 - ui
 - lang

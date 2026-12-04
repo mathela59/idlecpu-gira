@@ -3,13 +3,13 @@ id: GIRA-49
 type: story
 title: 'Design v2 — tokens : palette par ressource (flow-*), fonds bg-000…300, polices
   Chakra Petch / IBM Plex Sans / JetBrains Mono embarquées'
-status: in-progress
+status: done
 parent: GIRA-47
 assignee: matthieu.helary
 priority: high
 points: 3.0
 created: '2026-12-04T16:14:50+00:00'
-updated: '2026-12-04T17:46:13+00:00'
+updated: '2026-12-04T19:16:12+00:00'
 labels:
 - ui
 ---

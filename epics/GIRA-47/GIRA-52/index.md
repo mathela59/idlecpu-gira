@@ -3,13 +3,13 @@ id: GIRA-52
 type: story
 title: 'Design v2 — scène FlowPipeline desktop (1344 × 480) : traînées colorées par
   ressource, baies GPU, conduits Mémoire/Énergie/Froid, goulot en danger'
-status: in-progress
+status: done
 parent: GIRA-47
 assignee: matthieu.helary
 priority: high
 points: 8.0
 created: '2026-12-04T16:14:51+00:00'
-updated: '2026-12-04T17:46:15+00:00'
+updated: '2026-12-04T19:29:42+00:00'
 labels:
 - ui
 - infra
