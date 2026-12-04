@@ -2,12 +2,12 @@
 id: GIRA-14
 type: story
 title: 'Android : empaquetage Capacitor et APK signé'
-status: todo
+status: in-progress
 parent: GIRA-1
 priority: medium
 points: 3.0
 created: '2026-11-29T19:23:08+00:00'
-updated: '2026-11-29T19:23:08+00:00'
+updated: '2026-12-04T11:12:36+00:00'
 labels:
 - android
 - mvp
