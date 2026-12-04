@@ -3,9 +3,9 @@ id: GIRA-46
 type: epic
 title: Sortir les tickets gira dans un dépôt séparé (idlecpu-gira) monté en sous-module
   projet-gira
-status: review
+status: done
 created: '2026-12-04T11:03:22+00:00'
-updated: '2026-12-04T11:03:22+00:00'
+updated: '2026-12-04T11:07:18+00:00'
 labels:
 - chore
 - gira
