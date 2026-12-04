@@ -2,10 +2,10 @@
 id: GIRA-33
 type: epic
 title: 'Challenge et interaction : des décisions et des enjeux'
-status: in-progress
+status: done
 assignee: matthieu.helary
 created: '2026-12-01T14:09:07+00:00'
-updated: '2026-12-01T14:11:18+00:00'
+updated: '2026-12-04T16:09:18+00:00'
 ---
 
 # Challenge et interaction : des décisions et des enjeux
