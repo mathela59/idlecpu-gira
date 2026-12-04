@@ -3,13 +3,13 @@ id: GIRA-48
 type: story
 title: Design v2 — ranger la référence design dans docs/design et supprimer le doublon
   idlecpu-design/
-status: in-progress
+status: todo
 parent: GIRA-47
 assignee: matthieu.helary
 priority: low
 points: 1.0
 created: '2026-12-04T16:14:50+00:00'
-updated: '2026-12-04T17:38:12+00:00'
+updated: '2026-12-04T17:46:05+00:00'
 labels:
 - ui
 ---
